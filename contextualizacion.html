@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Markdown Files &#8212; My sample book</title>
+    <title>Contextualización &#8212; My sample book</title>
   
   
   
@@ -57,11 +57,13 @@
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
-    <script>DOCUMENTATION_OPTIONS.pagename = 'markdown';</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'contextualizacion';</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Content with notebooks" href="notebooks.html" />
-    <link rel="prev" title="Welcome to your Jupyter Book" href="intro.html" />
+    <link rel="next" title="Miniproyecto 3 - Clasificador Bayesiano" href="Miniproyecto%20-%20Bayes%20Classifier.html" />
+    <link rel="prev" title="Proyecto Integrador de Aprendizaje Automático 3 - Machine Learning" href="intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -175,14 +177,13 @@
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="intro.html">
-                    Welcome to your Jupyter Book
+                    Proyecto Integrador de Aprendizaje Automático 3 - Machine Learning
                 </a>
             </li>
         </ul>
         <ul class="current nav bd-sidenav">
-<li class="toctree-l1 current active"><a class="current reference internal" href="#">Markdown Files</a></li>
-<li class="toctree-l1"><a class="reference internal" href="notebooks.html">Content with notebooks</a></li>
-<li class="toctree-l1"><a class="reference internal" href="markdown-notebooks.html">Notebooks with MyST Markdown</a></li>
+<li class="toctree-l1 current active"><a class="current reference internal" href="#">Contextualización</a></li>
+<li class="toctree-l1"><a class="reference internal" href="Miniproyecto%20-%20Bayes%20Classifier.html"><strong>Miniproyecto 3 - Clasificador Bayesiano</strong></a></li>
 </ul>
 
     </div>
@@ -237,7 +238,7 @@
       
       
       
-      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
+      <li><a href="https://github.com/sePerezAlbor/ML-MiniProyecto3" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -254,7 +255,7 @@
       
       
       
-      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2Fmarkdown.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/sePerezAlbor/ML-MiniProyecto3/issues/new?title=Issue%20on%20page%20%2Fcontextualizacion.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -284,7 +285,7 @@
       
       
       
-      <li><a href="_sources/markdown.md" target="_blank"
+      <li><a href="_sources/contextualizacion.md" target="_blank"
    class="btn btn-sm btn-download-source-button dropdown-item"
    title="Download source file"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -368,7 +369,7 @@ document.write(`
               
 
 <div id="jb-print-docs-body" class="onlyprint">
-    <h1>Markdown Files</h1>
+    <h1>Contextualización</h1>
     <!-- Table of contents -->
     <div id="print-main-content">
         <div id="jb-print-toc">
@@ -378,10 +379,17 @@ document.write(`
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-is-myst">What is MyST?</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sample-roles-and-directives">Sample Roles and Directives</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#citations">Citations</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learn-more">Learn more</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clasificacion-de-enfermedades-cardiacas-con-modelos-bayesianos-gaussiannb">Clasificación de enfermedades cardíacas con modelos bayesianos (GaussianNB)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivo-general">Objetivo general</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#contexto-aplicado">Contexto aplicado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#enfoque-metodologico">Enfoque metodológico</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resultado-esperado">Resultado esperado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#restricciones-didacticas">Restricciones didácticas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#herramientas-sugeridas">Herramientas sugeridas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#diseno-sugerido-del-notebook">Diseño sugerido del notebook</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen">Resumen</a></li>
+</ul>
+</li>
 </ul>
             </nav>
         </div>
@@ -393,59 +401,99 @@ document.write(`
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section class="tex2jax_ignore mathjax_ignore" id="markdown-files">
-<h1>Markdown Files<a class="headerlink" href="#markdown-files" title="Link to this heading">#</a></h1>
-<p>Whether you write your book’s content in Jupyter Notebooks (<code class="docutils literal notranslate"><span class="pre">.ipynb</span></code>) or
-in regular markdown files (<code class="docutils literal notranslate"><span class="pre">.md</span></code>), you’ll write in the same flavor of markdown
-called <strong>MyST Markdown</strong>.
-This is a simple file to help you get started and show off some syntax.</p>
-<section id="what-is-myst">
-<h2>What is MyST?<a class="headerlink" href="#what-is-myst" title="Link to this heading">#</a></h2>
-<p>MyST stands for “Markedly Structured Text”. It
-is a slight variation on a flavor of markdown called “CommonMark” markdown,
-with small syntax extensions to allow you to write <strong>roles</strong> and <strong>directives</strong>
-in the Sphinx ecosystem.</p>
-<p>For more about MyST, see <a class="reference external" href="https://jupyterbook.org/content/myst.html">the MyST Markdown Overview</a>.</p>
+  <section class="tex2jax_ignore mathjax_ignore" id="contextualizacion">
+<h1>Contextualización<a class="headerlink" href="#contextualizacion" title="Link to this heading">#</a></h1>
+<section id="clasificacion-de-enfermedades-cardiacas-con-modelos-bayesianos-gaussiannb">
+<h2>Clasificación de enfermedades cardíacas con modelos bayesianos (GaussianNB)<a class="headerlink" href="#clasificacion-de-enfermedades-cardiacas-con-modelos-bayesianos-gaussiannb" title="Link to this heading">#</a></h2>
+<p>Este proyecto pertenece al curso de <strong>Machine Learning</strong> de la Universidad del Norte (Proyecto Integrador) y se centra en construir un clasificador <strong>supervisado</strong> para predecir la <strong>presencia o ausencia de enfermedad cardíaca</strong> a partir de indicadores clínicos, priorizando <strong>rapidez, simplicidad e interpretabilidad</strong> propias de los modelos bayesianos.</p>
+<section id="objetivo-general">
+<h3>Objetivo general<a class="headerlink" href="#objetivo-general" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><strong>Entrenar un modelo Naive Bayes Gaussiano (GaussianNB)</strong> para clasificar la presencia de enfermedad cardíaca.</p></li>
+<li><p><strong>Implementar un pipeline reproducible</strong> de preprocesamiento y modelado con <em>scikit-learn</em>.</p></li>
+<li><p><strong>Evaluar e interpretar</strong> el desempeño mediante métricas estándar y análisis probabilístico del aporte de cada variable.</p></li>
+</ol>
 </section>
-<section id="sample-roles-and-directives">
-<h2>Sample Roles and Directives<a class="headerlink" href="#sample-roles-and-directives" title="Link to this heading">#</a></h2>
-<p>Roles and directives are two of the most powerful tools in Jupyter Book. They
-are like functions, but written in a markup language. They both
-serve a similar purpose, but <strong>roles are written in one line</strong>, whereas
-<strong>directives span many lines</strong>. They both accept different kinds of inputs,
-and what they do with those inputs depends on the specific role or directive
-that is being called.</p>
-<p>Here is a “note” directive:</p>
-<div class="admonition note">
-<p class="admonition-title">Note</p>
-<p>Here is a note</p>
-</div>
-<p>It will be rendered in a special box when you build your book.</p>
-<p>Here is an inline directive to refer to a document: <a class="reference internal" href="markdown-notebooks.html"><span class="doc">Notebooks with MyST Markdown</span></a>.</p>
+<section id="contexto-aplicado">
+<h3>Contexto aplicado<a class="headerlink" href="#contexto-aplicado" title="Link to this heading">#</a></h3>
+<p>En entornos clínicos se requieren modelos <strong>transparentes</strong> que apoyen el <strong>diagnóstico temprano</strong>. Los clasificadores bayesianos resultan adecuados por su <strong>interpretabilidad</strong> (probabilidades y verosimilitudes por variable), su <strong>bajo costo computacional</strong> y su <strong>robustez</strong> en escenarios con múltiples mediciones clínicas (signos vitales, síntomas, antecedentes).</p>
 </section>
-<section id="citations">
-<h2>Citations<a class="headerlink" href="#citations" title="Link to this heading">#</a></h2>
-<p>You can also cite references that are stored in a <code class="docutils literal notranslate"><span class="pre">bibtex</span></code> file. For example,
-the following syntax: <code class="docutils literal notranslate"><span class="pre">{cite}`holdgraf_evidence_2014`</span></code> will render like
-this: <span id="id1">[<a class="reference internal" href="#id3" title="Christopher Ramsay Holdgraf, Wendy de Heer, Brian N. Pasley, and Robert T. Knight. Evidence for Predictive Coding in Human Auditory Cortex. In International Conference on Cognitive Neuroscience. Brisbane, Australia, Australia, 2014. Frontiers in Neuroscience.">HdHPK14</a>]</span>.</p>
-<p>Moreover, you can insert a bibliography into your page with this syntax:
-The <code class="docutils literal notranslate"><span class="pre">{bibliography}</span></code> directive must be used for all the <code class="docutils literal notranslate"><span class="pre">{cite}</span></code> roles to
-render properly.
-For example, if the references for your book are stored in <code class="docutils literal notranslate"><span class="pre">references.bib</span></code>,
-then the bibliography is inserted with:</p>
-<div class="docutils container" id="id2">
-<div role="list" class="citation-list">
-<div class="citation" id="id3" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">HdHPK14</a><span class="fn-bracket">]</span></span>
-<p>Christopher Ramsay Holdgraf, Wendy de Heer, Brian N. Pasley, and Robert T. Knight. Evidence for Predictive Coding in Human Auditory Cortex. In <em>International Conference on Cognitive Neuroscience</em>. Brisbane, Australia, Australia, 2014. Frontiers in Neuroscience.</p>
-</div>
-</div>
-</div>
+<section id="enfoque-metodologico">
+<h3>Enfoque metodológico<a class="headerlink" href="#enfoque-metodologico" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><strong>Datos y variables</strong></p>
+<ul>
+<li><p>Dataset sugerido: <strong>UCI Heart Disease</strong> (303 registros).</p></li>
+<li><p>Variables típicas: edad, sexo, presión arterial, colesterol, frecuencia cardiaca máxima, dolor torácico, angina inducida por ejercicio, glucosa elevada, entre otras.</p></li>
+<li><p>Variable objetivo: <strong>target</strong> (1 = enfermedad presente, 0 = ausencia).</p></li>
+</ul>
+</li>
+<li><p><strong>Preprocesamiento</strong></p>
+<ul>
+<li><p>Limpieza de valores faltantes y/o códigos especiales.</p></li>
+<li><p><strong>Codificación de variables categóricas</strong> (p. ej., <em>ChestPain</em>, <em>Thal</em>).</p></li>
+<li><p>Escalado solo si se combina con comparativos que lo requieran (no es obligatorio para GaussianNB).</p></li>
+<li><p>División de datos con <code class="docutils literal notranslate"><span class="pre">train_test_split</span></code>.</p></li>
+</ul>
+</li>
+<li><p><strong>Modelado</strong></p>
+<ul>
+<li><p><strong>Pipeline</strong>: transformaciones + <code class="docutils literal notranslate"><span class="pre">GaussianNB</span></code>.</p></li>
+<li><p>(Opcional) Comparar con <code class="docutils literal notranslate"><span class="pre">BernoulliNB</span></code>/<code class="docutils literal notranslate"><span class="pre">MultinomialNB</span></code> si se <strong>discretizan</strong> variables.</p></li>
+<li><p><strong>Validación cruzada</strong> para estimar la <strong>robustez</strong> del clasificador.</p></li>
+</ul>
+</li>
+<li><p><strong>Evaluación e interpretación</strong></p>
+<ul>
+<li><p>Métricas: <strong>accuracy, precision, recall, F1-score</strong>, <strong>matriz de confusión</strong>.</p></li>
+<li><p><strong>Curva ROC</strong> y <strong>AUC</strong>.</p></li>
+<li><p>Visualizaciones de <strong>distribuciones condicionales</strong> <span class="math notranslate nohighlight">\(p(x_j | y)\)</span>, <strong>densidades gaussianas</strong> por clase y <strong>probabilidades predichas</strong>.</p></li>
+<li><p>(Opcional) Comparativo con <strong>Regresión Logística</strong> para contrastar interpretabilidad y desempeño.</p></li>
+</ul>
+</li>
+</ul>
 </section>
-<section id="learn-more">
-<h2>Learn more<a class="headerlink" href="#learn-more" title="Link to this heading">#</a></h2>
-<p>This is just a simple starter to get you started.
-You can learn a lot more at <a class="reference external" href="https://jupyterbook.org">jupyterbook.org</a>.</p>
+<section id="resultado-esperado">
+<h3>Resultado esperado<a class="headerlink" href="#resultado-esperado" title="Link to this heading">#</a></h3>
+<p>Un <strong>notebook modular y documentado</strong> que incluya:</p>
+<ul class="simple">
+<li><p>Exploración y <strong>preprocesamiento</strong> del dataset.</p></li>
+<li><p><strong>Pipeline</strong> con <code class="docutils literal notranslate"><span class="pre">GaussianNB</span></code> y (opcional) modelos comparativos.</p></li>
+<li><p><strong>Métricas y visualizaciones</strong> claras (ROC/AUC, confusión, densidades por clase).</p></li>
+<li><p><strong>Análisis crítico</strong>: variables más influyentes desde la perspectiva probabilística, <strong>fortalezas y limitaciones</strong> (independencia condicional), y <strong>aplicabilidad clínica</strong>.</p></li>
+</ul>
+</section>
+<section id="restricciones-didacticas">
+<h3>Restricciones didácticas<a class="headerlink" href="#restricciones-didacticas" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p>Uso <strong>obligatorio</strong> de <code class="docutils literal notranslate"><span class="pre">Pipeline</span></code> de <em>scikit-learn</em>.</p></li>
+<li><p><strong>No</strong> usar <code class="docutils literal notranslate"><span class="pre">GridSearchCV</span></code> (GaussianNB carece de hiperparámetros principales).</p></li>
+<li><p>Trabajo <strong>reproducible</strong>, <strong>bien documentado</strong> y con <strong>justificación</strong> del enfoque bayesiano en el contexto médico.</p></li>
+</ul>
+</section>
+<section id="herramientas-sugeridas">
+<h3>Herramientas sugeridas<a class="headerlink" href="#herramientas-sugeridas" title="Link to this heading">#</a></h3>
+<p><code class="docutils literal notranslate"><span class="pre">pandas</span></code>, <code class="docutils literal notranslate"><span class="pre">numpy</span></code>, <code class="docutils literal notranslate"><span class="pre">scikit-learn</span></code>; <code class="docutils literal notranslate"><span class="pre">matplotlib</span></code>, <code class="docutils literal notranslate"><span class="pre">seaborn</span></code>; <strong>Jupyter Notebook</strong> o <strong>Google Colab</strong>.</p>
+</section>
+<section id="diseno-sugerido-del-notebook">
+<h3>Diseño sugerido del notebook<a class="headerlink" href="#diseno-sugerido-del-notebook" title="Link to this heading">#</a></h3>
+<ol class="arabic simple">
+<li><p><strong>Carga y análisis exploratorio</strong> (EDA) del UCI Heart Disease.</p></li>
+<li><p><strong>Preprocesamiento y codificación</strong> de variables.</p></li>
+<li><p><strong>Definición del Pipeline</strong> con <code class="docutils literal notranslate"><span class="pre">GaussianNB</span></code> (y comparativos opcionales).</p></li>
+<li><p><strong>Evaluación y visualizaciones</strong> (métricas, ROC/AUC, matriz de confusión, densidades).</p></li>
+<li><p><strong>Reflexión crítica y conclusiones</strong> (interpretabilidad, independencia, utilidad clínica).</p></li>
+</ol>
+</section>
+<section id="resumen">
+<h3>Resumen<a class="headerlink" href="#resumen" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><strong>Dataset:</strong> UCI Heart Disease (303 registros, datos clínicos reales).</p></li>
+<li><p><strong>Tarea:</strong> Clasificación binaria (enfermedad presente vs. ausencia).</p></li>
+<li><p><strong>Modelo núcleo:</strong> <strong>GaussianNB</strong> en <code class="docutils literal notranslate"><span class="pre">Pipeline</span></code>.</p></li>
+<li><p><strong>Ventajas clave:</strong> Velocidad, interpretabilidad probabilística, simplicidad y adecuación al ámbito clínico.</p></li>
+</ul>
+</section>
 </section>
 </section>
 
@@ -485,15 +533,15 @@ You can learn a lot more at <a class="reference external" href="https://jupyterb
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Welcome to your Jupyter Book</p>
+        <p class="prev-next-title"><strong>Proyecto Integrador de Aprendizaje Automático 3 - Machine Learning</strong></p>
       </div>
     </a>
     <a class="right-next"
-       href="notebooks.html"
+       href="Miniproyecto%20-%20Bayes%20Classifier.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title">Content with notebooks</p>
+        <p class="prev-next-title"><strong>Miniproyecto 3 - Clasificador Bayesiano</strong></p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -513,10 +561,17 @@ You can learn a lot more at <a class="reference external" href="https://jupyterb
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#what-is-myst">What is MyST?</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#sample-roles-and-directives">Sample Roles and Directives</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#citations">Citations</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#learn-more">Learn more</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#clasificacion-de-enfermedades-cardiacas-con-modelos-bayesianos-gaussiannb">Clasificación de enfermedades cardíacas con modelos bayesianos (GaussianNB)</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivo-general">Objetivo general</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#contexto-aplicado">Contexto aplicado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#enfoque-metodologico">Enfoque metodológico</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resultado-esperado">Resultado esperado</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#restricciones-didacticas">Restricciones didácticas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#herramientas-sugeridas">Herramientas sugeridas</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#diseno-sugerido-del-notebook">Diseño sugerido del notebook</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#resumen">Resumen</a></li>
+</ul>
+</li>
 </ul>
   </nav></div>
 
